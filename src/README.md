@@ -6,6 +6,8 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Role-based login routing for student/admin dashboards
+- Logout and client-side role guards for protected pages
 
 ## Getting Started
 
@@ -22,6 +24,7 @@ A super simple FastAPI application that allows students to view and sign up for 
    ```
 
 3. Open your browser and go to:
+   - App login page: http://localhost:8000/static/login.html
    - API documentation: http://localhost:8000/docs
    - Alternative documentation: http://localhost:8000/redoc
 

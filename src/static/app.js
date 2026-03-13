@@ -1,8 +1,25 @@
 document.addEventListener("DOMContentLoaded", () => {
+  if (!window.requireRole || !window.requireRole("student")) {
+    return;
+  }
+
   const activitiesList = document.getElementById("activities-list");
   const activitySelect = document.getElementById("activity");
   const signupForm = document.getElementById("signup-form");
   const messageDiv = document.getElementById("message");
+  const logoutButton = document.getElementById("logout-btn");
+  const sessionInfo = document.getElementById("session-info");
+
+  if (logoutButton) {
+    logoutButton.addEventListener("click", window.logout);
+  }
+
+  if (sessionInfo && window.getSession) {
+    const session = window.getSession();
+    sessionInfo.textContent = session
+      ? `Signed in as ${session.email} (${session.role})`
+      : "";
+  }
 
   // Function to fetch activities from API
   async function fetchActivities() {
