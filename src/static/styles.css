@@ -28,6 +28,30 @@ header h1 {
   margin-bottom: 10px;
 }
 
+.session-bar {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#session-info {
+  font-size: 14px;
+}
+
+#logout-btn {
+  background-color: #ffffff;
+  color: #1a237e;
+  border: 1px solid #d7dcff;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+#logout-btn:hover {
+  background-color: #eef1ff;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;

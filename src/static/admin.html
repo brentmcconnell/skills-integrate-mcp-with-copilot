@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard | Mergington High School</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mergington High School</h1>
+      <h2>Admin Dashboard</h2>
+      <div class="session-bar">
+        <span id="session-info"></span>
+        <button id="logout-btn" type="button">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h3>Activity Overview</h3>
+        <div id="admin-activities-list">
+          <p>Loading activities...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2023 Mergington High School</p>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="admin.js"></script>
+  </body>
+</html>
